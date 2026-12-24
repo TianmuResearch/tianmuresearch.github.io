@@ -1,0 +1,34 @@
+# Tianmu Research
+
+> Tianmu Research is a research team at Kuaishou studying multimodal AI for commerce. Its work spans product understanding, shopping assistance, and store operations.
+
+Tianmu-Omni studies how a single model can combine text, images, audio, and video to interpret livestreams and ground product claims in reviews and demonstrations.
+
+Tianmu-Agent uses reinforcement learning to study how agents complete multi-step tasks across devices and tools, recover from errors, and decide when to act or wait.
+
+Tianmu-Next explores full-duplex interaction, where an assistant can listen while speaking, respond to interruptions, and update a live demonstration while a task continues.
+
+## Official website
+
+- [Tianmu Research](https://tianmuresearch.github.io/): Team overview and research areas.
+- [Latest updates](https://tianmuresearch.github.io/#updates): Dated announcements of papers, benchmarks, and model releases.
+
+## Papers and benchmarks
+
+- [TianMu-Video](https://arxiv.org/abs/2612.10308): Technical report on combining shot planning and model post-training to generate e-commerce videos.
+- [SERA](https://arxiv.org/abs/2612.01812): A video token compression method that selects representative visual tokens and distributes a limited token budget across frames.
+- [When Does Agentic Video Understanding Help Livestream Product QA?](https://arxiv.org/abs/2612.01363): A study of 401 questions from 167 livestreams. Video search helped most when transcripts lacked key visual evidence.
+- [Environment-Agent-User Co-evolution (EAU)](https://arxiv.org/abs/2610.16523): A training method that uses interaction traces to adapt the environment, agent, and simulated user together.
+- [Grounded Product Understanding in Livestream Videos (GPUB)](https://arxiv.org/abs/2609.20508): A benchmark for matching a product to a catalog entry and locating the moments in a livestream that support the match.
+
+## Code and models
+
+- [Tianmu-Video-Agent](https://github.com/TianmuResearch/Tianmu-Video-Agent): Code for generating short e-commerce videos from product images and text briefs.
+- [Tianmu-Video-LTX-2-5](https://huggingface.co/TianmuResearch/Tianmu-Video-LTX-2-5): LoRA adapter for LTX-2.5 used in TianMu-Video.
+- [Tianmu-Emb-Uni](https://huggingface.co/TianmuResearch/Tianmu-Emb-Uni): A model that embeds text, images, video, audio, and visual documents in a shared space.
+- [Tianmu-MERE](https://huggingface.co/TianmuResearch/Tianmu-MERE): A retrieval model that matches Chinese text to fashion product images.
+
+## Optional
+
+- [Tianmu Research on GitHub](https://github.com/TianmuResearch): Public repositories.
+- [Tianmu Research on Hugging Face](https://huggingface.co/TianmuResearch): Model cards and weights.
